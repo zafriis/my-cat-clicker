@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="8dp"
+    android:background="@drawable/rounded_corner"
+    android:padding="12dp"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/catImage"
+        android:layout_width="218dp"
+        android:layout_height="318dp"
+        android:layout_marginBottom="8dp"
+        android:src="@drawable/cat9" />
+
+    <TextView
+        android:id="@+id/catName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Котик"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/catRarity"
+        android:layout_width="89dp"
+        android:layout_height="81dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/rarity_common"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:text="Обычный"
+        android:textSize="12sp" />
+</LinearLayout>

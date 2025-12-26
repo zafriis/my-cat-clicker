@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/textCatName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Барсик"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <ImageButton
+                android:id="@+id/buttonChangeCat"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:contentDescription="Сменить кота"
+                android:scaleType="centerInside"
+                android:src="@drawable/pomen"
+                android:background="@android:color/transparent"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💰 Очки: 0"
+            android:textSize="24sp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/textClickValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="За клик: +1"
+            android:textSize="16sp"
+            android:layout_marginBottom="5dp"/>
+
+        <TextView
+            android:id="@+id/textPassiveIncome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Пассивно: +0/сек"
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp"/>
+
+        <ImageView
+            android:id="@+id/imageCat"
+            android:layout_width="283dp"
+            android:layout_height="261dp"
+            android:layout_marginBottom="30dp"
+            android:contentDescription="Котик для кликов"
+            android:src="@drawable/cat1" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:paddingHorizontal="20dp">
+
+            <ImageButton
+                android:id="@+id/buttonShop"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:contentDescription="Магазин"
+                android:scaleType="fitCenter"
+                android:src="@drawable/shop"
+                android:background="@android:color/transparent"/>
+
+            <ImageButton
+                android:id="@+id/buttonGacha"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:contentDescription="Гача"
+                android:scaleType="fitCenter"
+                android:src="@drawable/gacha"
+                android:background="@android:color/transparent"/>
+
+            <ImageButton
+                android:id="@+id/buttonCollection"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:contentDescription="Коллекция"
+                android:scaleType="fitCenter"
+                android:src="@drawable/collec"
+                android:background="@android:color/transparent"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
